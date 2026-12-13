@@ -54,42 +54,42 @@ The global NoSQL database market is estimated at **$15B–$20B+ in 2025–2026**
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Redis](https://github.com/redis/redis)** <a href="https://github.com/redis/redis/stargazers"><img src="https://img.shields.io/github/stars/redis/redis?style=social&color=white" alt="Redis GitHub stars"/></a>  
+- **[Redis](https://github.com/redis/redis)** <a href="https://github.com/redis/redis/stargazers"><img src="https://img.shields.io/github/stars/redis/redis?style=social&color=white" alt="Redis GitHub_Stars"/></a>  
   **The in-memory data structure server for sub-millisecond latency.** **AGPL/RSALv2 licensed**. **Rich data structures**: strings, lists, sets, sorted sets, hashes, streams, HyperLogLogs, bitmaps, and JSON documents. **Vector search** via Redis Query Engine for semantic similarity, RAG, and GenAI applications. **Trade-off**: primarily in-memory—persistence via RDB/AOF is not a replacement for durable primary storage. **Best for caching, session stores, leaderboards, rate limiting, and real-time data**.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** <a href="https://github.com/ClickHouse/ClickHouse/stargazers"><img src="https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white" alt="ClickHouse GitHub stars"/></a>  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** <a href="https://github.com/ClickHouse/ClickHouse/stargazers"><img src="https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white" alt="ClickHouse GitHub_Stars"/></a>  
   **High-performance column-oriented DBMS for real-time analytical processing (OLAP).** **Apache 2.0 licensed**. Delivers vectorized query execution and high data compression for petabyte-scale aggregations and observability workloads. **Trade-off**: not designed for high-frequency single-row OLTP updates. **Best for real-time analytics, log/event ingestion, and time-series dashboards**.
 
-- **[CockroachDB](https://github.com/cockroachdb/cockroach)** <a href="https://github.com/cockroachdb/cockroach/stargazers"><img src="https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white" alt="CockroachDB GitHub stars"/></a>  
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** <a href="https://github.com/cockroachdb/cockroach/stargazers"><img src="https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white" alt="CockroachDB GitHub_Stars"/></a>  
   **The distributed SQL database for global consistency and survivability.** **BSL licensed** (converts to Apache 2.0). **Range partitioning with Multi-Raft consensus** and **Serializable Snapshot Isolation (SSI)** by default, eliminating write skew. **PostgreSQL wire compatibility**—existing drivers and ORMs work. **Trade-off**: CP/EC design prioritizes consistency, resulting in higher write latency than AP systems. **Best for global transactional systems**.
 
-- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** <a href="https://github.com/dragonflydb/dragonfly/stargazers"><img src="https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white" alt="Dragonfly GitHub stars"/></a>  
+- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** <a href="https://github.com/dragonflydb/dragonfly/stargazers"><img src="https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white" alt="Dragonfly GitHub_Stars"/></a>  
   **A modern, multi-threaded, shared-nothing in-memory data store.** **BSL licensed**. Drop-in Redis and Memcached API compatibility engineered to saturate modern multi-core CPUs with lower memory overhead and faster snapshotting. **Trade-off**: newer ecosystem than Redis. **Best for high-throughput caching and session workloads on large multi-core instances**.
 
-- **[MongoDB Community Server](https://github.com/mongodb/mongo)** <a href="https://github.com/mongodb/mongo/stargazers"><img src="https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white" alt="MongoDB GitHub stars"/></a>  
+- **[MongoDB Community Server](https://github.com/mongodb/mongo)** <a href="https://github.com/mongodb/mongo/stargazers"><img src="https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white" alt="MongoDB GitHub_Stars"/></a>  
   **The leading open-source document database with flexible JSON-like schemas.** **SSPL licensed** (not OSI-approved—review commercial use terms). Stores data in **flexible BSON documents** with nested arrays/objects, **multi-document ACID transactions**, and **horizontal sharding**. **Trade-off**: inline document storage can incur write amplification for large binary/image-heavy workloads. **Best for applications with naturally document-shaped data**.
 
-- **[Valkey](https://github.com/valkey-io/valkey)** <a href="https://github.com/valkey-io/valkey/stargazers"><img src="https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white" alt="Valkey GitHub stars"/></a>  
+- **[Valkey](https://github.com/valkey-io/valkey)** <a href="https://github.com/valkey-io/valkey/stargazers"><img src="https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white" alt="Valkey GitHub_Stars"/></a>  
   **The Linux Foundation-backed, BSD-3-Clause open-source fork of Redis.** **BSD-3-Clause licensed**. Maintains full wire-protocol and data-structure compatibility with Redis while introducing multi-threaded I/O optimizations and permissive open-source governance. **Best for teams seeking a permissively licensed, drop-in Redis alternative**.
 
-- **[PostgreSQL](https://github.com/postgres/postgres)** <a href="https://github.com/postgres/postgres/stargazers"><img src="https://img.shields.io/github/stars/postgres/postgres?style=social&color=white" alt="PostgreSQL GitHub stars"/></a>  
+- **[PostgreSQL](https://github.com/postgres/postgres)** <a href="https://github.com/postgres/postgres/stargazers"><img src="https://img.shields.io/github/stars/postgres/postgres?style=social&color=white" alt="PostgreSQL GitHub_Stars"/></a>  
   **The most advanced open-source relational database with first-class JSONB NoSQL support.** **PostgreSQL License**. **TOAST mechanism** maintains stable storage amplification across large payloads, and extensions like `pgvector` add vector similarity search. **Best for hybrid relational + semi-structured workloads needing strict ACID integrity**.
 
-- **[Neo4j](https://github.com/neo4j/neo4j)** <a href="https://github.com/neo4j/neo4j/stargazers"><img src="https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white" alt="Neo4j GitHub stars"/></a>  
+- **[Neo4j](https://github.com/neo4j/neo4j)** <a href="https://github.com/neo4j/neo4j/stargazers"><img src="https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white" alt="Neo4j GitHub_Stars"/></a>  
   **The leading native graph database engine.** **GPLv3 (Community) / Commercial**. Stores data as nodes and relationships with index-free adjacency and the **Cypher** query language for deep multi-hop traversals. **Trade-off**: horizontal write scaling is more constrained than wide-column stores. **Best for fraud detection, knowledge graphs, and recommendation engines**.
 
-- **[ScyllaDB](https://github.com/scylladb/scylladb)** <a href="https://github.com/scylladb/scylladb/stargazers"><img src="https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white" alt="ScyllaDB GitHub stars"/></a>  
+- **[ScyllaDB](https://github.com/scylladb/scylladb)** <a href="https://github.com/scylladb/scylladb/stargazers"><img src="https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white" alt="ScyllaDB GitHub_Stars"/></a>  
   **The Cassandra-compatible engine with order-of-magnitude performance gains.** **AGPL licensed**. **Built on the Seastar framework** (C++) for shared-nothing, per-core architecture. **Tablets** replace legacy vnodes with dynamically redistributed data units for faster scaling and lower tail latency. **Best for teams wanting Cassandra/DynamoDB API compatibility with lower hardware costs**.
 
-- **[ArangoDB](https://github.com/arangodb/arangodb)** <a href="https://github.com/arangodb/arangodb/stargazers"><img src="https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white" alt="ArangoDB GitHub stars"/></a>  
+- **[ArangoDB](https://github.com/arangodb/arangodb)** <a href="https://github.com/arangodb/arangodb/stargazers"><img src="https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white" alt="ArangoDB GitHub_Stars"/></a>  
   **The native multi-model engine unifying graph, document, and key-value in one C++ core.** **Apache 2.0 (Community)**. **Single query language (AQL)** handles graph traversals, document queries, full-text search, geo-spatial queries, and vector search with ACID transactions. **Best for connected data, social networks, and knowledge graphs**.
 
-- **[Apache Cassandra](https://github.com/apache/cassandra)** <a href="https://github.com/apache/cassandra/stargazers"><img src="https://img.shields.io/github/stars/apache/cassandra?style=social&color=white" alt="Apache Cassandra GitHub stars"/></a>  
+- **[Apache Cassandra](https://github.com/apache/cassandra)** <a href="https://github.com/apache/cassandra/stargazers"><img src="https://img.shields.io/github/stars/apache/cassandra?style=social&color=white" alt="Apache Cassandra GitHub_Stars"/></a>  
   **The wide-column store built for planet-scale write throughput.** **Apache 2.0 licensed**. **Consistent hashing with virtual nodes**, **tunable consistency per request** (`ANY` to `QUORUM`), and leaderless multi-datacenter replication. **Trade-off**: no native joins; denormalization required. **Best for write-heavy, time-series, and messaging workloads**.
 
-- **[Apache CouchDB](https://github.com/apache/couchdb)** <a href="https://github.com/apache/couchdb/stargazers"><img src="https://img.shields.io/github/stars/apache/couchdb?style=social&color=white" alt="Apache CouchDB GitHub stars"/></a>  
+- **[Apache CouchDB](https://github.com/apache/couchdb)** <a href="https://github.com/apache/couchdb/stargazers"><img src="https://img.shields.io/github/stars/apache/couchdb?style=social&color=white" alt="Apache CouchDB GitHub_Stars"/></a>  
   **Document database with HTTP/REST API, `_changes` feed, and master-master replication.** **Apache 2.0 licensed**. Built in Erlang for fault-tolerant, offline-first synchronization with PouchDB and mobile clients. **Best for offline-first applications needing peer-to-peer replication**.
 
 ---
